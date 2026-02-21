@@ -1,1 +1,1 @@
-# CSE-115.5-Project-Group-7-DiaryManagementSystem
+# Group-7-DiaryManagementSystem
